@@ -1,0 +1,6 @@
+# Local REST API plugin secrets (API key, TLS private key)
+.obsidian/plugins/obsidian-local-rest-api/data.json
+
+# Obsidian workspace/local state (machine-specific, not worth versioning)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
