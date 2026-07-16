@@ -1,0 +1,127 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: -0.5rem;
+}
+
+.file-picker {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: #5b4bda;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.file-picker input {
+  display: none;
+}
+
+#clipList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.clip {
+  display: flex;
+  gap: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.clip-preview {
+  width: 160px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: black;
+}
+
+.clip-controls {
+  flex: 1;
+  min-width: 0;
+}
+
+.clip-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.range-row {
+  margin-bottom: 0.5rem;
+}
+
+.range-row label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+}
+
+.range-row input[type="range"] {
+  width: 100%;
+}
+
+.clip-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.clip-actions button {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+}
+
+.clip-actions button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#exportButton {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  background: #5b4bda;
+  color: white;
+  cursor: pointer;
+}
+
+#exportButton:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+#status {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+#downloadLink {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: #2e8b57;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.hidden {
+  display: none;
+}
